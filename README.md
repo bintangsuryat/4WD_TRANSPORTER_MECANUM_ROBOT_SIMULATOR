@@ -1,6 +1,8 @@
-# Project Transporter
+# TRANSPORTER - FORKLIFT ROBOT SIMULATOR
 
 Simulator web 3D untuk robot transporter dengan **Mecanum 4WD**, forklift, fisika Rapier3D, telemetri, minimap, dan opsi kendali ESP32 melalui WebSocket.
+
+<img width="1920" height="1080" alt="Screenshot (18)" src="https://github.com/user-attachments/assets/7eff247b-992c-4b1b-b440-98c056496b89" />
 
 ## Fitur
 
