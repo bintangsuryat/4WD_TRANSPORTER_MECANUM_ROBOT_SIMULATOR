@@ -359,5 +359,4 @@ Tekan atau klik tombol E-Stop untuk menghentikan semua command. Klik kembali tom
 Parameter dapat diubah pada `src/config/robotConfig.ts`.
 
 ## Lisensi dan status project
-
-Project bersifat private (`package.json` menggunakan `private: true`). Dokumen kebutuhan teknis tersedia pada `PRD.md`.
+Open Source
